@@ -1,4 +1,4 @@
-## 📊 Evaluación Arquitectónica: Base de Datos Propia vs. API Externa (HU.3)
+## 📊 Evaluación Arquitectónica: Base de Datos Propia vs. API Externa 
 
 | Criterio | Base de Datos Propia (Seleccionada) | API Externa |
 | :--- | :--- | :--- |
@@ -12,7 +12,7 @@
 
 ---
 
-## 🛠️ Stack Técnico de Persistencia (HU.4)
+## 🛠️ Stack Técnico de Persistencia 
 
 * **Motor de Base de Datos:** `Oracle Database`
   * Elección empresarial con soporte para transacciones robustas, control de accesos estricto y triggers PL/SQL para la generación automática de alertas semafóricas.
