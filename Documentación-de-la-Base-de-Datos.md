@@ -1,5 +1,6 @@
-# 📶Modelo entidad-relación
-Este módulo describe la estructura relacional del sistema de inventario y trazabilidad de medicamentos, diseñado para gestionar el catálogo, los lotes físicos, su ubicación y la auditoría de movimientos.
+### 📶 Modelo entidad-relación
+
+Este módulo describe la estructura relacional del sistema de inventario y trazabilidad de medicamentos... (ver [Figura 1](#figura-1)).
 
 | Entidad | Descripción |
 | :--- | :--- |
@@ -11,14 +12,79 @@ Este módulo describe la estructura relacional del sistema de inventario y traza
 | **LOTES** | Existencias reales de un producto, controlando vencimiento y cantidad disponible. |
 | **LOG_MOVIMIENTOS** | Registro de auditoría que trazabiliza cada entrada, salida o ajuste. |
 
-<p align="center">
-  <img width="1123" height="529" alt="Diagrama de Entidad Relación de la Base de Datos" src="https://github.com/user-attachments/assets/8948e8da-31bb-488a-a9be-c5cd6c9e20dd" />
-  <br>
-  <sub><b>Figura 1.</b> Modelo Entidad-Relación (DER) del sistema de inventario y trazabilidad.</sub>
-</p>
+<a id="figura-1"></a>
+```mermaid
+erDiagram
+    ROLES ||--o{ USUARIOS : "asigna a"
+    CATEGORIAS ||--o{ MEDICAMENTOS : "clasifica a"
+    MEDICAMENTOS ||--o{ LOTES : "posee"
+    UBICACIONES ||--o{ LOTES : "almacena en"
+    USUARIOS ||--o{ LOG_MOVIMIENTOS : "ejecuta"
+    LOTES ||--o{ LOG_MOVIMIENTOS : "registra cambios en"
 
+    ROLES {
+        NUMBER id_rol PK
+        VARCHAR2 nombre_rol
+        VARCHAR2 descripcion
+    }
+
+    USUARIOS {
+        NUMBER id_usuario PK
+        VARCHAR2 nombre_completo
+        VARCHAR2 email
+        VARCHAR2 password_hash
+        NUMBER id_rol FK
+        VARCHAR2 estado
+        TIMESTAMP fecha_creacion
+    }
+
+    CATEGORIAS {
+        NUMBER id_categoria PK
+        VARCHAR2 nombre_categoria
+        VARCHAR2 descripcion
+    }
+
+    MEDICAMENTOS {
+        NUMBER id_medicamento PK
+        VARCHAR2 codigo_invima
+        VARCHAR2 nombre_comercial
+        VARCHAR2 principio_activo
+        VARCHAR2 concentracion
+        VARCHAR2 forma_farmaceutica
+        NUMBER id_categoria FK
+        NUMBER stock_minimo
+        NUMBER stock_total
+        VARCHAR2 estado
+    }
+
+    UBICACIONES {
+        NUMBER id_ubicacion PK
+        VARCHAR2 estante
+        VARCHAR2 nivel
+        VARCHAR2 descripcion
+    }
+
+    LOTES {
+        NUMBER id_lote PK
+        VARCHAR2 numero_lote
+        NUMBER id_medicamento FK
+        NUMBER cantidad_actual
+        DATE fecha_vencimiento
+        NUMBER id_ubicacion FK
+        VARCHAR2 estado_lote
+        TIMESTAMP fecha_ingreso
+    }
+
+    LOG_MOVIMIENTOS {
+        NUMBER id_log PK
+        NUMBER id_usuario FK
+        NUMBER id_lote FK
+        VARCHAR2 tipo_movimiento
+        NUMBER cantidad_afectada
+        VARCHAR2 detalle_cambio
+        TIMESTAMP fecha_hora
+    }
+```
 <p align="center">
-  <img width="1367" height="833" alt="Esquema de Base de Datos y Diccionario de Datos" src="https://github.com/user-attachments/assets/64c9f426-ecc2-4d77-97a2-81f64641b4d0" />
-  <br>
-  <sub><b>Figura 1.</b> Modelo Entidad-Relación (DER) del sistema de inventario y trazabilidad.</sub>
+  <sub><b>Figura 1.</b> Modelo Entidad-Relación del sistema de inventario y trazabilidad.</sub>
 </p>
