@@ -1,3 +1,4 @@
+# Modelo entidad-relación
 Este módulo describe la estructura relacional del sistema de inventario y trazabilidad de medicamentos, diseñado para gestionar el catálogo, los lotes físicos, su ubicación y la auditoría de movimientos.
 
 | Entidad | Descripción |
