@@ -1,4 +1,4 @@
-## 🎨 Paleta Oficial: "Pastel Farmacéutico" (HU.2)
+## 🎨 Paleta Oficial: "Pastel Farmacéutico" 
 
 Se implementó la **regla del 60-30-10** orientada a entornos hospitalarios/farmacéuticos para reducir el fatiga visual durante jornadas laborales extensas:
 
