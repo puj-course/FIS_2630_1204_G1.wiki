@@ -70,3 +70,5 @@ Establecer las bases conceptuales, operativas, de diseño UI/UX y arquitectónic
 
 * **Definition of Ready (DoR):** Un Issue se considera listo para ingresar al Sprint cuando posee descripción clara, criterios de aceptación definidos, etiqueta de prioridad, asignación de Story Points y un responsable (Assignee) asignado.
 * **Definition of Done (DoD):** Una tarea se da por completada cuando los criterios de aceptación han sido verificados, la documentación o código se encuentra integrada en el repositorio oficial, se revisó en Pull Request y la tarjeta en el tablero Kanban cambió al estado *Done*.
+
+## 🎯 Sprint Planning (Planificación del Sprint 2)
