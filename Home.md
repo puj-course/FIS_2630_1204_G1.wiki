@@ -1,7 +1,8 @@
 # 🏥 CareStock — Wiki del Proyecto
 
 Bienvenido a la Wiki oficial de **CareStock**, el sistema SaaS de gestión de inventario farmacéutico diseñado específicamente para farmacias independientes e IPS pequeñas.
-## 👥 Equipo de Trabajo (Grupo 1)
+
+Equipo de Trabajo (Grupo 1)
 
 * **Product Owner:** Mateo Salazar Bogotá
 * **Scrum Master:** Laura Sofía Ortiz Gómez
