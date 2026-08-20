@@ -1,6 +1,6 @@
 # 01. Visión del Proyecto y Delimitación del Alcance
 
-## Contexto del Sistema
+Contexto del Sistema
 CareStock nace para resolver las necesidades operativas de la gestión directa del mostrador en **farmacias independientes e IPS pequeñas**, garantizando trazabilidad de lotes, control de existencias y cumplimiento normativo en salud (Resolución 1403 de 2007 en Colombia).
 
 ---
