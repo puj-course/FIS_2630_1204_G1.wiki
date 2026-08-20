@@ -5,7 +5,7 @@ CareStock nace para resolver las necesidades operativas de la gestión directa d
 
 ---
 
-## Actores del Sistema
+ Actores del Sistema
 
 | Actor | Rol y Descripción |
 | :--- | :--- |
@@ -14,8 +14,7 @@ CareStock nace para resolver las necesidades operativas de la gestión directa d
 | **Encargado de Supervisión General (Admin)** | Usuario con visibilidad transversal sobre las operaciones, aprobación final de pedidos de compra y administración de usuarios/permisos. |
 
 ---
-
-## ⚙️ Matriz de Funcionalidades Principales
+ Matriz de Funcionalidades Principales
 
 * **Búsqueda y Consulta en Tiempo Real:** Filtrado y verificación instantánea de disponibilidad, lote y ubicación física.
 * **Registro de Entradas y Carga de Lotes:** Registro de nuevos productos o reabastecimientos ingresando cantidad, lote, fecha de vencimiento y ubicación.
