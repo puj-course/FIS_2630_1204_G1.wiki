@@ -3,6 +3,7 @@
 * **Fecha:** 11 de Agosto de 2026
 * **Asistentes:** Todo el equipo (Mateo Salazar, Laura Ortiz, Valentina Carrillo, Alejandro Rodríguez, Santiago Cadena)
 * **Duración:** 60 minutos
+
 🎯 1. Objetivo del Sprint (Sprint Goal)
 Establecer las bases conceptuales, operativas, de diseño UI/UX y arquitectónicas del proyecto CareStock, delimitando el alcance funcional para la gestión en mostrador (Jefe de Farmacia y Auxiliar), definiendo la paleta visual institucional y seleccionando el esquema de persistencia de datos bajo Oracle Database para garantizar el cumplimiento normativo (Resolución 1403 de 2007) y la trazabilidad de lotes (FEFO).
 
