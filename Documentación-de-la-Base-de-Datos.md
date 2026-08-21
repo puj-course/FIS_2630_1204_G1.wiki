@@ -89,18 +89,25 @@ erDiagram
   <sub><b>Figura 1.</b> Modelo Entidad-Relación del sistema de inventario y trazabilidad.</sub>
 </p>
 
- Cardinalidad y relaciones
+###  Cardinalidad y relaciones
+
 El modelo entidad-relación es el plano, y el DDL (`CREATE TABLE`) es la construcción real. Cada entidad del diagrama se vuelve una tabla, cada atributo una columna, cada línea de relación una `FOREIGN KEY`, y los símbolos de cardinalidad (uno-a-muchos "patas de gallo") se traducen en qué tabla lleva la FK: por ejemplo, un medicamento tiene muchos lotes, así que `id_medicamento` vive como FK en LOTES.
+
 Hay tres tipos de cardinalidad:
-Uno a uno (1:1): una fila de A se relaciona con máximo una fila de B, "un usuario tiene un solo perfil biométrico".
-Uno a muchos (1:N): una fila de A puede relacionarse con muchas filas de B, pero cada fila de B pertenece solo a una fila de A, y se ve en la notación "pata de gallo".
-Muchos a muchos (N:M): varias filas de A se relacionan con varias de B.
-Relación (1 → N)	Regla de negocio que representa
-ROLES → USUARIOS	Un rol se asigna a muchos usuarios, pero un usuario tiene un solo rol
-CATEGORIAS → MEDICAMENTOS	Una categoría clasifica muchos medicamentos, cada medicamento tiene una sola categoría
-MEDICAMENTOS → LOTES	Un medicamento puede tener muchos lotes en el tiempo, cada lote es de un solo medicamento
-UBICACIONES → LOTES	Una ubicación física almacena varios lotes, cada lote está en un solo lugar
-USUARIOS → LOG_MOVIMIENTOS	Un usuario ejecuta muchos movimientos, cada movimiento lo hizo un solo usuario
-LOTES → LOG_MOVIMIENTOS	Un lote registra muchos movimientos (entradas, salidas, ajustes), cada movimiento afecta un solo lote
+
+- **Uno a uno (1:1):** una fila de A se relaciona con máximo una fila de B, "un usuario tiene un solo perfil biométrico".
+- **Uno a muchos (1:N):** una fila de A puede relacionarse con muchas filas de B, pero cada fila de B pertenece solo a una fila de A, y se ve en la notación "pata de gallo".
+- **Muchos a muchos (N:M):** varias filas de A se relacionan con varias de B.
+
+| Relación (1 → N) | Regla de negocio que representa |
+| :--- | :--- |
+| **ROLES → USUARIOS** | Un rol se asigna a muchos usuarios, pero un usuario tiene un solo rol |
+| **CATEGORIAS → MEDICAMENTOS** | Una categoría clasifica muchos medicamentos, cada medicamento tiene una sola categoría |
+| **MEDICAMENTOS → LOTES** | Un medicamento puede tener muchos lotes en el tiempo, cada lote es de un solo medicamento |
+| **UBICACIONES → LOTES** | Una ubicación física almacena varios lotes, cada lote está en un solo lugar |
+| **USUARIOS → LOG_MOVIMIENTOS** | Un usuario ejecuta muchos movimientos, cada movimiento lo hizo un solo usuario |
+| **LOTES → LOG_MOVIMIENTOS** | Un lote registra muchos movimientos (entradas, salidas, ajustes), cada movimiento afecta un solo lote |
+
+
 
 
