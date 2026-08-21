@@ -89,7 +89,7 @@ erDiagram
   <sub><b>Figura 1.</b> Modelo Entidad-Relación del sistema de inventario y trazabilidad.</sub>
 </p>
 
-###  Cardinalidad y relaciones
+###  Implementacion y relaciones
 
 El modelo entidad-relación es el plano, y el DDL (`CREATE TABLE`) es la construcción real. Cada entidad del diagrama se vuelve una tabla, cada atributo una columna, cada línea de relación una `FOREIGN KEY`, y los símbolos de cardinalidad (uno-a-muchos "patas de gallo") se traducen en qué tabla lleva la FK: por ejemplo, un medicamento tiene muchos lotes, así que `id_medicamento` vive como FK en LOTES.
 
