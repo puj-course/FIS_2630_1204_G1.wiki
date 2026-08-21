@@ -74,4 +74,6 @@ Establecer las bases conceptuales, operativas, de diseño UI/UX y arquitectónic
 ## 🎯 Sprint Planning (Planificación del Sprint 2)
 
 
-<img width="2000" height="957" alt="image" src="https://github.com/user-attachments/assets/68e3ea5b-17bd-4918-8dab-29feb68aa9a3" />
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/68e3ea5b-17bd-4918-8dab-29feb68aa9a3" alt="Sprint Planning" width="100%" />
+</div>
