@@ -72,3 +72,6 @@ Establecer las bases conceptuales, operativas, de diseño UI/UX y arquitectónic
 * **Definition of Done (DoD):** Una tarea se da por completada cuando los criterios de aceptación han sido verificados, la documentación o código se encuentra integrada en el repositorio oficial, se revisó en Pull Request y la tarjeta en el tablero Kanban cambió al estado *Done*.
 
 ## 🎯 Sprint Planning (Planificación del Sprint 2)
+
+
+<img width="2000" height="957" alt="image" src="https://github.com/user-attachments/assets/68e3ea5b-17bd-4918-8dab-29feb68aa9a3" />
