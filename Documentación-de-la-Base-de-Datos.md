@@ -88,3 +88,4 @@ erDiagram
 <p align="center">
   <sub><b>Figura 1.</b> Modelo Entidad-Relación del sistema de inventario y trazabilidad.</sub>
 </p>
+
