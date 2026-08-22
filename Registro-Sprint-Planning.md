@@ -103,17 +103,17 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 | Código (Issue) | Descripción / Nombre del Hito Unificado | Responsable (Assignee) | Prioridad | Tamaño / Estimación | Etiquetas (Labels) |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| **`HU.6 (#6)`** | Documentación de Requerimientos Funcionales - Módulo de Inventario y Alertas | Laura Ortiz, Valentina Carrillo | `High` | **L** *(4 pts)* | `Requirements`, `Documentation`, `UI/UX`, `Priority: High`, `Size: L` |
-| **`HU.7 (#7)`** | Documentación de Requerimientos Funcionales - Módulo de Despacho y Reportes | Laura Ortiz, Valentina Carrillo | `High` | **L** *(4 pts)* | `Requirements`, `Documentation`, `UI/UX`, `Priority: High`, `Size: L` |
-| **`HU.8 (#8)`** | Definición del Modelo Relacional a partir del MER | Mateo Salazar | `High` | **M** *(2 pts)* | `Database`, `Design`, `Priority: High`, `Size: M` |
-| **`HU.9 (#9)`** | Investigación de Implementación en Oracle Database | Alejandro Rodríguez, Santiago Cadena | `High` | **M** *(2 pts)* | `Database`, `Backend`, `Research`, `Priority: High`, `Size: M` |
-| **`HU.10 (#10)`** | Seguimiento de Tareas y Coordinación del Sprint | Laura Ortiz | `Medium` | **M** *(2 pts)* | `Management`, `Documentation`, `Priority: Medium`, `Size: M` |
+| ** (#6)`** | Documentación de Requerimientos Funcionales - Módulo de Inventario y Alertas | Laura Ortiz, Valentina Carrillo | `High` | **L** *(4 pts)* | `Requirements`, `Documentation`, `UI/UX`, `Priority: High`, `Size: L` |
+| ** (#7)`** | Documentación de Requerimientos Funcionales - Módulo de Despacho y Reportes | Laura Ortiz, Valentina Carrillo | `High` | **L** *(4 pts)* | `Requirements`, `Documentation`, `UI/UX`, `Priority: High`, `Size: L` |
+| **(#8)`** | Definición del Modelo Relacional a partir del MER | Mateo Salazar | `High` | **M** *(2 pts)* | `Database`, `Design`, `Priority: High`, `Size: M` |
+| **(#9)`** | Investigación de Implementación en Oracle Database | Alejandro Rodríguez, Santiago Cadena | `High` | **M** *(2 pts)* | `Database`, `Backend`, `Research`, `Priority: High`, `Size: M` |
+| **(#10)`** | Seguimiento de Tareas y Coordinación del Sprint | Laura Ortiz | `Medium` | **M** *(2 pts)* | `Management`, `Documentation`, `Priority: Medium`, `Size: M` |
 
 ---
 
  🔍 4. Detalle y Criterios de Aceptación por Hito Unificado
 
- 🔹 HU.6 (#6) – Documentación de Requerimientos Funcionales: Módulo de Inventario y Alertas
+ 🔹  (#6) – Documentación de Requerimientos Funcionales: Módulo de Inventario y Alertas
 * **Descripción:** Documentar de manera detallada los requerimientos funcionales del sistema enfocados en los módulos de gestión de inventario (entradas, lotes, stock) y sistema de alertas (vencimiento y stock mínimo), especificando flujos, reglas de negocio y validaciones necesarias para la operación del Jefe de Farmacia y el Auxiliar.
 * **Criterios de Aceptación:**
   - [ ] Documentación detallada de los requerimientos funcionales para el módulo de inventario (registro de entradas, carga de lotes, gestión de stock mínimo).
@@ -124,7 +124,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
- 🔹 HU.7 (#7) – Documentación de Requerimientos Funcionales: Módulo de Despacho y Reportes
+ 🔹(#7) – Documentación de Requerimientos Funcionales: Módulo de Despacho y Reportes
 * **Descripción:** Documentar los requerimientos funcionales del sistema enfocados en los módulos de despacho de medicamentos (con lógica FEFO) y generación de reportes (historial de movimientos, productos agotados, mermas por vencimiento), especificando flujos, reglas de negocio y formatos de salida.
 * **Criterios de Aceptación:**
   - [ ] Documentación detallada de los requerimientos funcionales para el módulo de despacho (lógica FEFO, sugerencia de lote, descuento de inventario).
@@ -135,7 +135,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
- 🔹 HU.8 (#8) – Definición del Modelo Relacional a partir del MER
+ 🔹(#8) – Definición del Modelo Relacional a partir del MER
 * **Descripción:** A partir del Modelo Entidad-Relación (MER) diseñado en el Sprint 1, elaborar el modelo relacional definitivo, definiendo tablas, atributos, tipos de datos, claves primarias, claves foráneas y restricciones de integridad referencial que serán implementadas en Oracle Database.
 * **Criterios de Aceptación:**
   - [ ] Definición completa del modelo relacional con todas las tablas necesarias (`usuarios`, `roles`, `productos`, `lotes`, `movimientos`, `alertas`, `configuraciones`, `proveedores`).
@@ -146,7 +146,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
- 🔹 HU.9 (#9) – Investigación de Implementación en Oracle Database
+ 🔹(#9) – Investigación de Implementación en Oracle Database
 * **Descripción:** Investigar y documentar la implementación técnica de la base de datos en Oracle Database, definiendo la configuración del entorno de desarrollo, las herramientas de conexión, los scripts de creación de tablas y las consideraciones de rendimiento y seguridad para el sistema CareStock.
 * **Criterios de Aceptación:**
   - [ ] Documentación de la configuración del entorno Oracle Database (versión, requisitos, instalación).
@@ -158,7 +158,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
- 🔹 HU.10 (#10) – Seguimiento de Tareas y Coordinación del Sprint
+ 🔹(#10) – Seguimiento de Tareas y Coordinación del Sprint
 * **Descripción:** Realizar el seguimiento activo de las tareas asignadas durante el Sprint 2, garantizando que el equipo avance según lo planificado, identificando y resolviendo impedimentos, facilitando las ceremonias Scrum y actualizando el tablero de trabajo en GitHub Projects.
 * **Criterios de Aceptación:**
   - [ ] Facilitación de las ceremonias Scrum (Daily Standups, Sprint Review, Sprint Retrospective).
@@ -175,5 +175,5 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 | Aspecto | Detalle |
 | :--- | :--- |
 | **Dependencias** | La definición del modelo relacional (`HU.8`) depende del MER desarrollado en el Sprint 1. |
-| **Colaboraciones** | **Laura** y **Valentina** trabajarán de manera conjunta en los requerimientos funcionales (`HU.6` y `HU.7`). **Alejandro** y **Santiago** investigarán la implementación en Oracle (`HU.9`) en paralelo con la definición del modelo por parte de **Mateo** (`HU.8`). |
+| **Colaboraciones** | **Laura** y **Valentina** trabajarán de manera conjunta en los requerimientos funcionales (`#6` y `#7`). **Alejandro** y **Santiago** investigarán la implementación en Oracle (`#9`) en paralelo con la definición del modelo por parte de **Mateo** (`#9`). |
 | **Entregable clave** | Al finalizar el Sprint 2, se debe contar con el modelo relacional definitivo y los scripts DDL listos para ser implementados en el Sprint 3. |
