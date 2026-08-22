@@ -84,12 +84,12 @@ Establecer las bases conceptuales, operativas, de diseño UI/UX y arquitectónic
 
 ---
 
-## 🎯 1. Objetivo del Sprint (Sprint Goal)
+🎯 1. Objetivo del Sprint (Sprint Goal)
 Avanzar en la definición funcional y técnica del sistema **CareStock**, documentando los requerimientos funcionales detallados para los módulos de inventario, alertas y reportes, definiendo el modelo relacional de la base de datos a partir del MER existente, investigando la implementación técnica en Oracle Database y realizando el seguimiento del avance del sprint para garantizar el cumplimiento de los entregables.
 
 ---
 
-## 📊 2. Capacidad del Equipo y Resumen
+ 📊 2. Capacidad del Equipo y Resumen
 
 | Indicador | Valor |
 | :--- | :--- |
@@ -99,7 +99,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
-## 📑 3. Desglose del Sprint Backlog
+📑 3. Desglose del Sprint Backlog
 
 | Código (Issue) | Descripción / Nombre del Hito Unificado | Responsable (Assignee) | Prioridad | Tamaño / Estimación | Etiquetas (Labels) |
 | :--- | :--- | :--- | :---: | :---: | :--- |
@@ -111,9 +111,9 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
-## 🔍 4. Detalle y Criterios de Aceptación por Hito Unificado
+ 🔍 4. Detalle y Criterios de Aceptación por Hito Unificado
 
-### 🔹 HU.6 (#6) – Documentación de Requerimientos Funcionales: Módulo de Inventario y Alertas
+ 🔹 HU.6 (#6) – Documentación de Requerimientos Funcionales: Módulo de Inventario y Alertas
 * **Descripción:** Documentar de manera detallada los requerimientos funcionales del sistema enfocados en los módulos de gestión de inventario (entradas, lotes, stock) y sistema de alertas (vencimiento y stock mínimo), especificando flujos, reglas de negocio y validaciones necesarias para la operación del Jefe de Farmacia y el Auxiliar.
 * **Criterios de Aceptación:**
   - [ ] Documentación detallada de los requerimientos funcionales para el módulo de inventario (registro de entradas, carga de lotes, gestión de stock mínimo).
@@ -124,7 +124,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
-### 🔹 HU.7 (#7) – Documentación de Requerimientos Funcionales: Módulo de Despacho y Reportes
+ 🔹 HU.7 (#7) – Documentación de Requerimientos Funcionales: Módulo de Despacho y Reportes
 * **Descripción:** Documentar los requerimientos funcionales del sistema enfocados en los módulos de despacho de medicamentos (con lógica FEFO) y generación de reportes (historial de movimientos, productos agotados, mermas por vencimiento), especificando flujos, reglas de negocio y formatos de salida.
 * **Criterios de Aceptación:**
   - [ ] Documentación detallada de los requerimientos funcionales para el módulo de despacho (lógica FEFO, sugerencia de lote, descuento de inventario).
@@ -135,7 +135,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
-### 🔹 HU.8 (#8) – Definición del Modelo Relacional a partir del MER
+ 🔹 HU.8 (#8) – Definición del Modelo Relacional a partir del MER
 * **Descripción:** A partir del Modelo Entidad-Relación (MER) diseñado en el Sprint 1, elaborar el modelo relacional definitivo, definiendo tablas, atributos, tipos de datos, claves primarias, claves foráneas y restricciones de integridad referencial que serán implementadas en Oracle Database.
 * **Criterios de Aceptación:**
   - [ ] Definición completa del modelo relacional con todas las tablas necesarias (`usuarios`, `roles`, `productos`, `lotes`, `movimientos`, `alertas`, `configuraciones`, `proveedores`).
@@ -146,7 +146,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
-### 🔹 HU.9 (#9) – Investigación de Implementación en Oracle Database
+ 🔹 HU.9 (#9) – Investigación de Implementación en Oracle Database
 * **Descripción:** Investigar y documentar la implementación técnica de la base de datos en Oracle Database, definiendo la configuración del entorno de desarrollo, las herramientas de conexión, los scripts de creación de tablas y las consideraciones de rendimiento y seguridad para el sistema CareStock.
 * **Criterios de Aceptación:**
   - [ ] Documentación de la configuración del entorno Oracle Database (versión, requisitos, instalación).
@@ -158,7 +158,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
-### 🔹 HU.10 (#10) – Seguimiento de Tareas y Coordinación del Sprint
+ 🔹 HU.10 (#10) – Seguimiento de Tareas y Coordinación del Sprint
 * **Descripción:** Realizar el seguimiento activo de las tareas asignadas durante el Sprint 2, garantizando que el equipo avance según lo planificado, identificando y resolviendo impedimentos, facilitando las ceremonias Scrum y actualizando el tablero de trabajo en GitHub Projects.
 * **Criterios de Aceptación:**
   - [ ] Facilitación de las ceremonias Scrum (Daily Standups, Sprint Review, Sprint Retrospective).
@@ -170,26 +170,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 
 ---
 
-## 🤝 5. Acuerdos del Equipo (DoR & DoD)
-
-### 📌 Definition of Ready (DoR)
-Un Issue se considera listo para ingresar al Sprint cuando posee:
-1. Descripción clara.
-2. Criterios de aceptación definidos.
-3. Etiqueta de prioridad.
-4. Asignación de Story Points.
-5. Un responsable (*Assignee*) asignado.
-
-### 🏁 Definition of Done (DoD)
-Una tarea se da por completada cuando:
-1. Los criterios de aceptación han sido verificados.
-2. La documentación o código se encuentra integrada en el repositorio oficial.
-3. Se revisó mediante **Pull Request**.
-4. La tarjeta en el tablero Kanban cambió al estado **Done**.
-
----
-
-## 📌 6. Notas Adicionales
+ 📌 5. Notas Adicionales
 
 | Aspecto | Detalle |
 | :--- | :--- |
