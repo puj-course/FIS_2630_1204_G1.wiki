@@ -178,7 +178,7 @@ Avanzar en la definición funcional y técnica del sistema **CareStock**, docume
 | **Colaboraciones** | **Laura** y **Valentina** trabajarán de manera conjunta en los requerimientos funcionales (`#6` y `#7`). **Alejandro** y **Santiago** investigarán la implementación en Oracle (`#9`) en paralelo con la definición del modelo por parte de **Mateo** (`#9`). |
 | **Entregable clave** | Al finalizar el Sprint 2, se debe contar con el modelo relacional definitivo y los scripts DDL listos para ser implementados en el Sprint 3. |
 
-# 🎯 Planificación del Sprint 3 (Sprint Planning)
+#🎯 Planificación del Sprint 3 (Sprint Planning)
 
 * **Fecha:** 24 de Agosto de 2026
 * **Duración:** 60 minutos
