@@ -108,6 +108,26 @@ Hay tres tipos de cardinalidad:
 | **USUARIOS → LOG_MOVIMIENTOS** | Un usuario ejecuta muchos movimientos, cada movimiento lo hizo un solo usuario |
 | **LOTES → LOG_MOVIMIENTOS** | Un lote registra muchos movimientos (entradas, salidas, ajustes), cada movimiento afecta un solo lote |
 
+## Implementación de la base de datos
 
+Usamos MySQL (o PostgreSQL, cualquiera de los dos sirve) porque todo el modelo es relacional, con llaves foráneas bien definidas — no hay razón para meter NoSQL en esto.
+
+La idea es crear las 7 tablas en orden: primero las que no dependen de nadie (ROLES, CATEGORIAS, UBICACIONES), después USUARIOS y MEDICAMENTOS, y al final LOTES y LOG_MOVIMIENTOS, que sí dependen de las anteriores. Cada tabla tiene su ID autoincremental como llave primaria, y las relaciones se hacen con FOREIGN KEY en la tabla que "recibe" la relación (por ejemplo, LOTES tiene el id_medicamento como FK). También le metemos restricciones básicas como NOT NULL en los campos que sí o sí deben llenarse, y UNIQUE en cosas como el código INVIMA o el usuario.
+
+### ¿Qué tan grande es?
+
+Es chiquita, nada del otro mundo. Estamos hablando de un inventario de farmacia normal:
+
+| Tabla | Tamaño estimado |
+|---|---|
+| ROLES | 3-5 registros, prácticamente fijo |
+| USUARIOS | 10-50 |
+| CATEGORIAS | 10-30 |
+| MEDICAMENTOS | 200-1000 |
+| UBICACIONES | 50-200 |
+| LOTES | Crece con el tiempo, cada compra mete un lote nuevo |
+| LOG_MOVIMIENTOS | La que más crece, cada entrada/salida/ajuste queda registrado ahí |
+
+En espacio, estamos hablando de unos pocos MB al principio, tal vez unos GB con el tiempo. No es nada que necesite particionar la base ni pensar en algo distribuido, con un servidor normal alcanza de sobra.
 
 
