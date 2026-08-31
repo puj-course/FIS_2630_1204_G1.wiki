@@ -111,5 +111,7 @@ Los tres diagramas se derivan de las especificaciones funcionales documentadas e
 <img width="442" height="306" alt="image" src="https://github.com/user-attachments/assets/6d8c2c87-c4e0-4ade-9207-dc9d9803ba00" />
 <img width="442" height="211" alt="image" src="https://github.com/user-attachments/assets/1c153bcc-70c3-478b-b99c-87dec24385ae" />
 
+Lo hicimos entre Valentina y Laura, sin embargo, lo subo yo ya que mi compañera no tiene acceso al repositorio
+
 
 
