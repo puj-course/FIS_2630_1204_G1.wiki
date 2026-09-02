@@ -24,7 +24,7 @@ Registro inmutable de la metodología de desarrollo, reuniones y seguimiento del
 
 ### 💻 3. Código Fuente y Prototipo (`/Proto/`)
 Contiene la implementación real del primer incremento funcional.
-* **[Código Fuente Java (`/Proto/src/com/carestock/`)](../../blob/main/Proto/src/com/carestock/):** Módulos del sistema (Controladores, Vistas en JavaFX, Modelos y DAO de persistencia JDBC).
+* **[Código Fuente Java](https://github.com/puj-course/FIS_2630_1204_G1/tree/main/Proto/src/com/carestock):** Módulos del sistema (Controladores, Vistas en JavaFX, Modelos y DAO de persistencia JDBC).
 * **[Librerías y Drivers (`/Proto/lib/`)](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/Proto/Documentacion_Prototipo.md):** Dependencias para la conexión con PostgreSQL (Neon DB).
 
 ---
