@@ -107,9 +107,10 @@ Modelar dos escenarios relacionados con el sistema de alertas de vencimiento: (a
 Los tres diagramas se derivan de las especificaciones funcionales documentadas en el Sprint 2 (Hitos #6 y #7) y son consistentes con el modelo relacional aprobado en la Hito #8, implementado físicamente en Oracle en el Hito #11. Los objetos y controladores representados en los diagramas corresponden directamente a las clases definidas en el Diagrama de Clases del Hito #12 (`Producto`, `Lote`, `Movimiento`, `Alerta`), y a sus métodos clave (`crearLote()`, `despacharFEFO()`, `evaluarVencimientos()`).
 
 ### Diagramas
-<img width="442" height="279" alt="image" src="https://github.com/user-attachments/assets/d3afb6eb-b263-4306-950a-6e420ac576d3" />
-<img width="442" height="306" alt="image" src="https://github.com/user-attachments/assets/6d8c2c87-c4e0-4ade-9207-dc9d9803ba00" />
-<img width="442" height="211" alt="image" src="https://github.com/user-attachments/assets/1c153bcc-70c3-478b-b99c-87dec24385ae" />
+
+<img width="1159" height="904" alt="1Fundamentos" src="https://github.com/user-attachments/assets/1ac75696-a3cc-45ab-bfc5-c81952574f81" />
+<img width="1192" height="916" alt="2Fundamentos" src="https://github.com/user-attachments/assets/503a63b5-9689-448d-ba7c-b0bdd3a76d23" />
+<img width="1600" height="809" alt="3Fundamentos" src="https://github.com/user-attachments/assets/e9d06431-8ede-4556-b9b4-ab0b85203008" />
 
 Lo hicimos entre Valentina y Laura, sin embargo, lo subo yo ya que mi compañera no tiene acceso al repositorio
 
