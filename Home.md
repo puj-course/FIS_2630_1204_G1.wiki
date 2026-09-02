@@ -9,8 +9,8 @@ A continuación se detalla la estructura y contenido de cada sección del reposi
 
 ### 🏛️ 1. Arquitectura y Diseño (`/DOCS/POO/`)
 Espacio dedicado a la especificación técnica, modelos UML y proyecciones de escalabilidad del sistema.
-* **[Diagrama de Componentes y Visión Futura](../../blob/main/DOCS/POO/ARQUITECTURA_FUTURA.md):** Especificación C4Context para la transición de la arquitectura monolítica a microservicios.
-* **[Diagrama de Despliegue e Infraestructura](../../blob/main/DOCS/POO/DIAGRAMA_DESPLIEGUE.md):** Mapeo de nodos en la nube, orquestación con Docker/K8s, balanceo de carga, Redis y Neon PostgreSQL.
+* **[Diagrama de Componentes y Visión Futura](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/DOCS/POO/ARQUITECTURA_FUTURA.md):** Especificación C4Context para la transición de la arquitectura monolítica a microservicios.
+* **[Diagrama de Despliegue e Infraestructura](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/DOCS/POO/DIAGRAMA_DESPLIEGUE.md):** Mapeo de nodos en la nube, orquestación con Docker/K8s, balanceo de carga, Redis y Neon PostgreSQL.
 
 ---
 
