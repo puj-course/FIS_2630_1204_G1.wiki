@@ -11,6 +11,8 @@ Se implementó la **regla del 60-30-10** orientada a entornos hospitalarios/farm
 | **Alerta — Crítico** | `#F0A8A8` (Coral Pastel) | Indicadores semafóricos de producto agotado o vencido. |
 
 ---
+<img width="1400" height="730" alt="image" src="https://github.com/user-attachments/assets/d3fc23ca-10fe-4d79-b06b-24ed56ec4e74" />
+
 
 ## 🖥️ Estructura y Módulos de la Interfaz
 1. **Dashboard General:** Indicadores clave (KPIs) con total de existencias, productos próximos a vencer y accesos directos.
