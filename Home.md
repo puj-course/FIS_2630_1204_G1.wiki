@@ -11,6 +11,8 @@ A continuación se detalla la estructura y contenido de cada sección del reposi
 Espacio dedicado a la especificación técnica, modelos UML y proyecciones de escalabilidad del sistema.
 * **[Diagrama de Componentes y Visión Futura](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/DOCS/POO/ARQUITECTURA_FUTURA.md):** Especificación C4Context para la transición de la arquitectura monolítica a microservicios.
 * **[Diagrama de Despliegue e Infraestructura](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/DOCS/POO/DIAGRAMA_DESPLIEGUE.md):** Mapeo de nodos en la nube, orquestación con Docker/K8s, balanceo de carga, Redis y Neon PostgreSQL.
+* [Diagrama de Clases](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/DOCS/POO/Docpoo.md): Modelo estático del sistema que define la estructura principal, incluyendo las clases, sus atributos, métodos y las relaciones de asociación, herencia o dependencia entre ellas. 
+* [Diagrama entidad relacion base de datos](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/DOCS/basededatos/DocBase.md): Modelo conceptual y lógico que representa la estructura de almacenamiento de los datos del sistema, detallando las entidades, sus atributos y las relaciones de cardinalidad entre ellas.
 
 ---
 
