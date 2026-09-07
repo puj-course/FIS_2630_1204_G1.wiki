@@ -31,4 +31,4 @@ Contiene la implementación real del primer incremento funcional.
 ## 🚀 Guía de Inicio Rápido (Quick Start)
 
 Para clonar, compilar y ejecutar el prototipo de CareStock en tu entorno local, consulta la sección de instalación en la página principal:
-👉 **[Ver Instrucciones de Ejecución en el README.md](../../blob/main/README.md)**
+👉 **[Ver Instrucciones de Ejecución en el README.md](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/README.md)**
