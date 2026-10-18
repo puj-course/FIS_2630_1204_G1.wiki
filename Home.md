@@ -9,7 +9,7 @@ A continuación se detalla la estructura y contenido de cada sección del reposi
 
 ### 🏛️ 1. Arquitectura y Diseño (`/docs/architecture/`)
 Espacio dedicado a la especificación técnica, modelos UML y proyecciones de escalabilidad del sistema.
-* **[Diagrama de Componentes](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/docs/architecture/ARQUITECTURA_FUTURA.md):** Especificación para la transición de la arquitectura monolítica a microservicios.
+* **[Diagrama de Componentes](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/docs/diagramas/DIAGRAMA_COMPONENTES_C4.md):** Especificación para la transición de la arquitectura monolítica a microservicios.
 * **[Diagrama de Despliegue](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/docs/architecture/Diagrama_Despliegue_carestock1.1.drawio.png):** Mapeo de nodos en la nube, orquestación con Docker/K8s, balanceo de carga, Redis y Neon PostgreSQL.
 * [Diagrama de Clases](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/docs/architecture/Docpoo.md): Modelo estático del sistema que define la estructura principal, incluyendo las clases, sus atributos, métodos y las relaciones de asociación, herencia o dependencia entre ellas. 
 * [Diagrama entidad relacion base de datos](https://github.com/puj-course/FIS_2630_1204_G1/blob/main/docs/architecture/DocBase.md): Modelo conceptual y lógico que representa la estructura de almacenamiento de los datos del sistema, detallando las entidades, sus atributos y las relaciones de cardinalidad entre ellas.
